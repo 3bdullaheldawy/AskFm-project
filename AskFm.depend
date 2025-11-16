@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1763312253 source:c:\users\cs\downloads\projects\askfm\main.cpp
+	<iostream>
+	<string>
+	<vector>
+	<fstream>
+
